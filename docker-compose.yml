@@ -2,6 +2,9 @@ services:
   iot-dashboard:
     build:
       context: .
+      args:
+        VITE_API_USERNAME: ${DASHBOARD_USER}
+        VITE_API_PASSWORD: ${DASHBOARD_PASS}
     container_name: iot-dashboard
     ports:
       - "8080:80"

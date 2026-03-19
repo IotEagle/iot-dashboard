@@ -1,4 +1,4 @@
-export default function Sidebar({ devices, selectedId, onSelect, onSignout, username }) {
+export default function Sidebar({ devices, selectedId, onSelect }) {
   return (
     <aside className="flex flex-col w-64 shrink-0 bg-dark-800 border-r border-dark-600 h-screen">
       {/* Header */}
@@ -11,7 +11,7 @@ export default function Sidebar({ devices, selectedId, onSelect, onSignout, user
         </div>
         <div className="min-w-0">
           <p className="font-semibold text-white text-sm truncate">IoT Dashboard</p>
-          <p className="text-gray-500 text-xs truncate">{username}</p>
+          <p className="text-gray-500 text-xs truncate">IotEagle</p>
         </div>
       </div>
 
@@ -43,18 +43,9 @@ export default function Sidebar({ devices, selectedId, onSelect, onSignout, user
         )}
       </div>
 
-      {/* Signout */}
-      <div className="px-3 py-3 border-t border-dark-600">
-        <button
-          onClick={onSignout}
-          className="w-full btn-ghost flex items-center gap-2 text-sm"
-        >
-          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
-              d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
-          </svg>
-          Sign Out
-        </button>
+      {/* Footer */}
+      <div className="px-5 py-3 border-t border-dark-600">
+        <p className="text-gray-600 text-xs">Live IoT Monitoring</p>
       </div>
     </aside>
   )
